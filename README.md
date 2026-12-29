@@ -5,7 +5,7 @@ Writing C++, learning digital logic and algorithms.
 
 ## Projects
 
-*
+-- **[asm-file-viewer](https://github.com/Andrew-and-Roger/asm-file-viewer)** — DOS-программа на ассемблере 8086: просмотр текстового файла в окне с учётом размера
 
 ## Stack
 
